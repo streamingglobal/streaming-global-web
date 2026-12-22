@@ -1,0 +1,11 @@
+STREAMING GLOBAL — ARCHIVOS DEL SITIO
+
+Este paquete contiene el sitio web y sus imágenes.
+
+Para publicarlo en GitHub Pages, sube TODOS los elementos conservando las rutas:
+- index.html
+- logo-streaming-global.png
+- carpeta logos/ con todos los archivos .webp
+
+No cambies los nombres de los archivos ni la ubicación de la carpeta logos.
+El sitio usa WhatsApp 3192312331 y el correo streamingglobal10@gmail.com.
